@@ -1,0 +1,24 @@
+{
+  "environment": "Linux Python 3.12.16 PostgreSQL 19.0",
+  "scope": "Direct engine calls, 16 threads, local PostgreSQL. Mocked provider, no network delivery or HTTP. Delayed jobs checked before due time.",
+  "leads": 1000,
+  "seconds": 10.154,
+  "intake_seconds": 1.628,
+  "capture_p95_ms": 36.57,
+  "duplicate_events_rejected": 250,
+  "states": {
+    "Waiting": 250,
+    "Callback": 250,
+    "Interested": 250,
+    "Closed": 250
+  },
+  "checks": {
+    "unique_calls": 1000,
+    "interactions": 1000,
+    "sales": 250,
+    "followups_due": 250,
+    "callbacks_due": 250,
+    "unprocessed": 0,
+    "errors": 0
+  }
+}
